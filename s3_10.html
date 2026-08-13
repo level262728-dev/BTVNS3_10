@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CatPhotoApp</title>
+  <style>
+    /* Định dạng font chữ và khoảng cách trang */
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 0 20px;
+      color: #333;
+      line-height: 1.5;
+    }
+
+    h1, h2, h3 {
+      color: #111;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    /* Kích thước các hình ảnh */
+    .img-main {
+      width: 250px;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .img-list {
+      width: 250px;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    figcaption {
+      font-size: 14px;
+      margin-top: 5px;
+    }
+
+    /* Định dạng bảng giống ảnh mẫu */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #777;
+      padding: 6px 8px;
+      font-size: 13px;
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    th {
+      font-weight: bold;
+    }
+
+    .table-img {
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+    }
+
+    /* Định dạng Form và Khung Fieldset */
+    fieldset {
+      border: 1px solid #ccc;
+      margin-bottom: 15px;
+      padding: 10px 15px;
+      border-radius: 4px;
+    }
+
+    legend {
+      font-size: 14px;
+      padding: 0 5px;
+    }
+
+    label {
+      font-size: 14px;
+      margin-right: 15px;
+      cursor: pointer;
+    }
+
+    .input-group {
+      margin-top: 10px;
+    }
+
+    input[type="text"] {
+      padding: 4px;
+      width: 180px;
+    }
+
+    button[type="submit"] {
+      padding: 4px 10px;
+      cursor: pointer;
+    }
+
+    /* Chân trang */
+    footer {
+      margin-top: 30px;
+      font-size: 13px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <h1>CatPhotoApp</h1>
+
+  <!-- 1. Cat Photos -->
+  <section>
+    <h2>Cat Photos</h2>
+    <p>Everyone loves <a href="#">cute cats</a> online!</p>
+    <p>See more <a href="#">cat photos</a> in our gallery.</p>
+    <img class="img-main" src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=300" alt="Cute cat">
+  </section>
+
+  <!-- 2. Cat Lists -->
+  <section>
+    <h2>Cat Lists</h2>
+    
+    <h3>Things cats love:</h3>
+    <ul>
+      <li>cat nip</li>
+      <li>laser pointers</li>
+      <li>lasagna</li>
+    </ul>
+
+    <figure>
+      <img class="img-list" src="https://images.unsplash.com/photo-1619895092538-128341789043?w=300" alt="Lasagna">
+      <figcaption>Cats <em>love</em> lasagna.</figcaption>
+    </figure>
+
+    <h3>Top 3 things cats hate:</h3>
+    <ol>
+      <li>flea treatment</li>
+      <li>thunder</li>
+      <li>other cats</li>
+    </ol>
+
+    <figure>
+      <img class="img-list" src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=300" alt="Other cats">
+      <figcaption>Cats <em>hate</em> other cats.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 3. Cat Breed (Table) -->
+  <section>
+    <h2>Cat Breed</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Breed</th>
+          <th>Location of origin</th>
+          <th>Type</th>
+          <th>Body type</th>
+          <th>Coat type and length</th>
+          <th>Coat pattern</th>
+          <th>Image</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="#">Abyssinian</a><sup>[8]</sup></td>
+          <td>Unspecified, but somewhere in Afro-Asia, likely <a href="#">Ethiopia</a><sup>[9]</sup></td>
+          <td>Natural</td>
+          <td>Semi-foreign</td>
+          <td>Short</td>
+          <td>Ticked tabby</td>
+          <td><img class="table-img" src="https://images.unsplash.com/photo-1513245543132-31f507417b26?w=100" alt="Abyssinian"></td>
+        </tr>
+        <tr>
+          <td><a href="#">Aegean</a></td>
+          <td>Greece</td>
+          <td>Natural</td>
+          <td>Moderate</td>
+          <td>Semi-long</td>
+          <td>Multi-color</td>
+          <td><img class="table-img" src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=100" alt="Aegean"></td>
+        </tr>
+        <tr>
+          <td><a href="#">American Bobtail</a><sup>[10]</sup></td>
+          <td>United States<sup>[11]</sup></td>
+          <td>Mutation of shortened tail</td>
+          <td>Cobby</td>
+          <td>Semi-long</td>
+          <td>All</td>
+          <td><img class="table-img" src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?w=100" alt="American Bobtail"></td>
+        </tr>
+        <tr>
+          <td><a href="#">American Curl</a><sup>[12]</sup></td>
+          <td>United States<sup>[11]</sup></td>
+          <td>Mutation</td>
+          <td>Semi-foreign</td>
+          <td>Semi-long</td>
+          <td>All</td>
+          <td><img class="table-img" src="https://images.unsplash.com/photo-1561948955-570b270e7c36?w=100" alt="American Curl"></td>
+        </tr>
+        <tr>
+          <td><a href="#">American Ringtail</a></td>
+          <td>United States<sup>[11]</sup></td>
+          <td>Mutation</td>
+          <td>Foreign</td>
+          <td>Semi-long</td>
+          <td>All</td>
+          <td><img class="table-img" src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=100" alt="American Ringtail"></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 4. Cat Form -->
+  <section>
+    <h2>Cat Form</h2>
+    <form action="#" method="POST">
+      
+      <!-- Khung chọn Indoor/Outdoor -->
+      <fieldset>
+        <legend>Is your cat an indoor or outdoor cat?</legend>
+        <label><input type="radio" name="location" value="indoor" checked> Indoor</label>
+        <label><input type="radio" name="location" value="outdoor"> Outdoor</label>
+      </fieldset>
+
+      <!-- Khung chọn Tính cách -->
+      <fieldset>
+        <legend>What's your cat's personality?</legend>
+        <label><input type="checkbox" name="personality" value="loving" checked> Loving</label>
+        <label><input type="checkbox" name="personality" value="lazy"> Lazy</label>
+        <label><input type="checkbox" name="personality" value="energetic"> Energetic</label>
+      </fieldset>
+
+      <!-- Ô nhập URL và Nút Submit -->
+      <div class="input-group">
+        <input type="text" placeholder="cat photo URL" required>
+        <button type="submit">Submit</button>
+      </div>
+
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>No Copyright - <a href="https://rikkei.edu.vn">rikkei.edu.vn</a></p>
+  </footer>
+
+</body>
+</html>
